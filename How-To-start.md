@@ -9,7 +9,7 @@
 - Install requirements
 `pip install -r requirements.txt`
 
-Enjoy!
-
+<br>
 **Using Docker**
+<br>
 Work in progress
