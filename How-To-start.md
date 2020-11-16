@@ -4,6 +4,8 @@
 
 - Creating Virtual Environments
 `python3 -m venv env1`
+
+- Activate Virtual Environments
 `source env1/bin/activate`
 
 - Install requirements
