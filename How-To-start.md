@@ -1,3 +1,4 @@
+**Without using Docker**
 - Clone this repository
 `git clone https://github.com/Squirrel-Network/nebula8.git`
 
@@ -9,3 +10,6 @@
 `pip install -r requirements.txt`
 
 Enjoy!
+
+**Using Docker**
+Work in progress
