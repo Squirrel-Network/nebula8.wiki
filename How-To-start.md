@@ -3,10 +3,10 @@
 `git clone https://github.com/Squirrel-Network/nebula8.git`
 
 - Creating Virtual Environments
-`python3 -m venv env1`
+`python3 -m venv env`
 
 - Activate Virtual Environments
-`source env1/bin/activate`
+`source env/bin/activate`
 
 - Install requirements
 `pip install -r requirements.txt`
