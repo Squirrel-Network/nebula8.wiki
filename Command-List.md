@@ -12,3 +12,6 @@
 | /ban  | Ban the user |
 
 # Commands for User
+| Command | Description |
+| --- | --- |
+| /google {text}  | Do a Google search |
