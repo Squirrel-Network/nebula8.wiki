@@ -7,5 +7,8 @@
 | /exit | The bot exits the chat |
 
 # Commands for Admin
+| Command | Description |
+| --- | --- |
+| /ban  | Ban the user |
 
 # Commands for User
