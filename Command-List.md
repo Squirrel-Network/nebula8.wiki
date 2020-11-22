@@ -15,3 +15,4 @@
 | Command | Description |
 | --- | --- |
 | /google {text}  | Do a Google search |
+| /distro | Random Linux Distro |
