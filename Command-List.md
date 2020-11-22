@@ -10,6 +10,8 @@
 | Command | Description |
 | --- | --- |
 | /ban  | Ban the user |
+| /lang  | Set Group Language |
+| /status  | Info Group and Status |
 
 # Commands for User
 | Command | Description |
