@@ -22,4 +22,5 @@
 | /google {text}  | Do a Google search |
 | /distro | Random Linux Distro |
 | /source | Bot source and version |
+| /mdn {text} | Do a MDN search |
 | @admin | It can be used in response to a user or not, call the admins |
