@@ -16,7 +16,7 @@
 # Commands for User
 | Command | Description |
 | --- | --- |
-| /start | Start the Bot/Help |
+| /start | Start the Bot/Help (It works in private) |
 | /google {text}  | Do a Google search |
 | /distro | Random Linux Distro |
 | /source | Bot source and version |
