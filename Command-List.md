@@ -9,7 +9,9 @@
 # Commands for Admin
 | Command | Description |
 | --- | --- |
-| /ban  | Ban the user |
+| /ban  | ban a user in response |
+| /ban @username  | Ban a user by nickname (They are not used in response to a user) |
+| /ban 123456789 | Ban a user by id (They are not used in response to a user) |
 | /lang  | Set Group Language |
 | /status  | Info Group and Status |
 
