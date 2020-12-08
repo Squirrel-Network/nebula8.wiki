@@ -19,3 +19,5 @@
 | /start | Start the Bot/Help |
 | /google {text}  | Do a Google search |
 | /distro | Random Linux Distro |
+| /source | Bot source and version |
+| @admin | It can be used in response to a user or not, call the admins |
