@@ -14,6 +14,7 @@
 | /ban 123456789 | Ban a user by id (They are not used in response to a user) |
 | /lang  | Set Group Language |
 | /status  | Info Group and Status |
+| /info  | User Info |
 
 # Commands for User
 | Command | Description |
