@@ -3,7 +3,7 @@
 | --- | --- |
 | /b {text} | BroadCast |
 | /server | Server Status |
-| /s {text} | Superban |
+| /s {text} | superban in response to a user |
 | /exit | The bot exits the chat |
 
 # Commands for Admin
@@ -15,6 +15,7 @@
 | /lang  | Set Group Language |
 | /status  | Info Group and Status |
 | /info  | User Info |
+| /say {text}  | make the bot repeat a message |
 
 # Commands for User
 | Command | Description |
