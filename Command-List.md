@@ -12,6 +12,7 @@
 | /ban  | ban a user in response |
 | /ban @username  | Ban a user by nickname (They are not used in response to a user) |
 | /ban 123456789 | Ban a user by id (They are not used in response to a user) |
+| /warn  | warn a user in response |
 | /lang  | Set Group Language |
 | /status  | Info Group and Status |
 | /info  | User Info |
