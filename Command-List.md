@@ -16,6 +16,7 @@
 | /status  | Info Group and Status |
 | /info  | User Info |
 | /say {text}  | make the bot repeat a message |
+| /settings | Config the bot |
 
 # Commands for User
 | Command | Description |
