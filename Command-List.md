@@ -18,6 +18,7 @@
 | /info  | User Info |
 | /say {text}  | make the bot repeat a message |
 | /settings | Config the bot |
+| /delete | delete message in response |
 
 # Commands for User
 | Command | Description |
