@@ -28,6 +28,8 @@
 | @admin | It can be used in response to a user or not, call the admins |
 
 # Plugins
+| Command | Description |
+| --- | --- |
 | /google {text}  | Do a Google search |
 | /distro | Random Linux Distro |
 | /mdn {text} | Do a MDN search |
