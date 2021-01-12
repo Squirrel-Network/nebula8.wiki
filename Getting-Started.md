@@ -3,8 +3,8 @@ There are two ways to install Nebula: with Docker and without.
 
 ### Without Docker
 #### Requirements:
-- python 3.8
-- MariaDB
+- python 3.7+
+- MariaDB or MySQL
 - pip
 
 ### Installation:
