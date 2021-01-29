@@ -25,6 +25,7 @@
 | --- | --- |
 | /start | Start the Bot/Help (It works in private) |
 | /source | Bot source and version |
+| /help | Do you need help? |
 | @admin | It can be used in response to a user or not, call the admins |
 
 # Plugins
