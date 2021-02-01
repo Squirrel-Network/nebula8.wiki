@@ -1,3 +1,5 @@
+## Legend:
+
 # Commands for Owner
 | Command | Description |
 | --- | --- |
