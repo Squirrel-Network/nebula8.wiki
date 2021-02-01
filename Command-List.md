@@ -1,4 +1,4 @@
-## Legend:
+## Legend: {text} = text to be inserted without the braces
 
 # Commands for Owner
 | Command | Description |
