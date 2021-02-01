@@ -1,4 +1,6 @@
-## Legend: {text} = text to insert without the braces, if not present there is no text to insert.
+## Legend:
+<br>
+{text} = text to insert without the braces, if not present there is no text to insert.
 
 # Commands for Owner
 | Command | Description |
