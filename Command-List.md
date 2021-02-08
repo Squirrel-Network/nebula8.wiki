@@ -38,3 +38,4 @@
 | /google {text}  | Do a Google search |
 | /distro | Random Linux Distro |
 | /mdn {text} | Do a MDN search |
+| /wiki {text} | Do a Wikipedia search |
