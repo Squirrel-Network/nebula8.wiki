@@ -1,13 +1,13 @@
 ## Legend:
 <br>
-{text} = text to insert without the braces, if not present there is no text to insert.
+{args} = text to insert without the braces, if not present there is no text to insert.
 
 # Commands for Owner
 | Command | Description |
 | --- | --- |
-| /b {text} | BroadCast |
+| /b {args} | BroadCast |
 | /server | Server Status |
-| /s {text} | superban in response to a user |
+| /s {args} | superban in response to a user |
 | /exit | The bot exits the chat |
 
 # Commands for Admin
@@ -20,9 +20,10 @@
 | /lang  | Set Group Language |
 | /status  | Info Group and Status |
 | /info  | User Info |
-| /say {text}  | make the bot repeat a message |
+| /say {args}  | make the bot repeat a message |
 | /settings | Config the bot |
 | /delete | delete message in response |
+| /welcome {args} or /welcome | You can change the welcome of your group |
 
 # Commands for User
 | Command | Description |
@@ -35,7 +36,7 @@
 # Plugins
 | Command | Description |
 | --- | --- |
-| /google {text}  | Do a Google search |
+| /google {args}  | Do a Google search |
 | /distro | Random Linux Distro |
-| /mdn {text} | Do a MDN search |
-| /wiki {text} | Do a Wikipedia search |
+| /mdn {args} | Do a MDN search |
+| /wiki {args} | Do a Wikipedia search |
