@@ -19,7 +19,7 @@
 | /warn  | warn a user in response |
 | /lang  | Set Group Language |
 | /status  | Info Group and Status |
-| /info  | User Info |
+| /info  | User information (to be used in response) |
 | /say {args}  | make the bot repeat a message |
 | /settings | Config the bot |
 | /delete | delete message in response |
