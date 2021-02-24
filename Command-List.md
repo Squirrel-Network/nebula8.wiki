@@ -33,6 +33,7 @@
 | /source | Bot source and version |
 | /help | Do you need help? |
 | @admin | It can be used in response to a user or not, call the admins |
+| /io | Use it privately and it gives you information and tells you if you are blacklisted |
 
 # Plugins
 | Command | Description |
