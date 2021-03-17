@@ -7,7 +7,7 @@ There are two ways to install Nebula: with Docker and without.
 - MariaDB or MySQL
 - pip
 
-### Installation:
+### Installation With Linux:
 - Clone the repository `git clone https://github.com/Squirrel-Network/nebula8.git`
 - Create the virtual environment `python3 -m venv env`
 - Activate the environment `source env/bin/activate`
