@@ -7,7 +7,8 @@
 | --- | --- |
 | /b {args} | BroadCast |
 | /server | Server Status |
-| /s {args} | superban in response to a user |
+| /s | superban in response to a user |
+| /s iduser | superban user (They are not used in response to a user) |
 | /exit | The bot exits the chat |
 
 # Commands for Admin
@@ -42,3 +43,4 @@
 | /distro | Random Linux Distro |
 | /mdn {args} | Do a MDN search |
 | /wiki {args} | Do a Wikipedia search |
+| /weather {args} | Do a Weather Search |
