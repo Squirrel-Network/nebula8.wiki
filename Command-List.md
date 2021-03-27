@@ -26,6 +26,7 @@
 | /delete | delete message in response |
 | /welcome {args} or /welcome | You can change the welcome of your group |
 | /check| Check the correct permissions of the bot |
+| /mute| Mute a user in the group in response to a user  |
 
 # Commands for User
 | Command | Description |
