@@ -1,1 +1,1 @@
-By SquirrelNetwork Team
+By [SquirrelNetwork](https://squirrel-network.online/) Team
