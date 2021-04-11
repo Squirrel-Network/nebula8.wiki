@@ -12,6 +12,7 @@ There are two ways to install Nebula: with Docker and without.
 - Create the virtual environment `python3 -m venv env`
 - Activate the environment `source env/bin/activate`
 - Install requirements `pip install -r requirements.txt`
+- Start with the command `python3 main.py`
 
 ### With Docker
 #### WIP
