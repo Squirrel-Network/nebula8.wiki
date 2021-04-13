@@ -18,6 +18,7 @@
 | /ban @username  | Ban a user by nickname (They are not used in response to a user) |
 | /ban 123456789 | Ban a user by id (They are not used in response to a user) |
 | /warn  | warn a user in response |
+| /setwarn  | Configure the maximum number of warns |
 | /lang  | Set Group Language |
 | /status  | Info Group and Status |
 | /info  | User information (to be used in response) |
@@ -26,6 +27,7 @@
 | /delete | delete message in response |
 | /welcome {args} or /welcome | You can change the welcome of your group |
 | /check| Check the correct permissions of the bot |
+| /setrules {args}| Change the rules |
 | /mute| Mute a user in the group in response to a user  |
 
 # Commands for User
