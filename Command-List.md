@@ -1,5 +1,6 @@
 ## Legend:
 <br>
+List updated on 13/04/2021
 {args} = text to insert without the braces, if not present there is no text to insert.
 
 # Commands for Owner
