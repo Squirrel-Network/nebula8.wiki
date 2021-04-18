@@ -11,6 +11,7 @@ List updated on 13/04/2021
 | /server | Server Status |
 | /s | superban in response to a user |
 | /s iduser | superban user (They are not used in response to a user) |
+| /community| Save the community or update it |
 | /exit | The bot exits the chat |
 
 # Commands for Admin
