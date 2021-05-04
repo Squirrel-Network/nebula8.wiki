@@ -50,3 +50,4 @@ List updated on 13/04/2021
 | /mdn {args} | Do a MDN search |
 | /wiki {args} | Do a Wikipedia search |
 | /weather {args} | Do a Weather Search |
+| /inspire | Send a random quote from inspirobot |
