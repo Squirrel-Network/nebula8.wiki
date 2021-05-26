@@ -1,6 +1,6 @@
 ## Legend:
 <br>
-List updated on 13/04/2021
+List updated on 26/05/2021
 <br>
 {args} = text to insert without the braces, if not present there is no text to insert.
 
@@ -10,6 +10,7 @@ List updated on 13/04/2021
 | /b {args} | BroadCast |
 | /server | Server Status |
 | /s | superban in response to a user |
+| /w | whitelist in response to a user |
 | /s iduser | superban user (They are not used in response to a user) |
 | /community| Save the community or update it |
 | /exit | The bot exits the chat |
