@@ -32,6 +32,7 @@ List updated on 26/05/2021
 | /welcome {args} or /welcome | You can change the welcome of your group |
 | /check| Check the correct permissions of the bot |
 | /setrules {args}| Change the rules |
+| /setnousername | Change the behavior of the no username filter |
 | /mute| Mute a user in the group in response to a user  |
 
 # Commands for User
