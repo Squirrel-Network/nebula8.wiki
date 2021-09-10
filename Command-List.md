@@ -30,6 +30,8 @@ List updated on 26/05/2021
 | /settings | Config the bot |
 | /delete | delete message in response |
 | /welcome {args} or /welcome | You can change the welcome of your group |
+| /welcomebuttons add "titlebutton" "urlbutton" | Add a button to the welcome |
+| /welcomebuttons | Show the buttons in the welcome |
 | /check| Check the correct permissions of the bot |
 | /setrules {args}| Change the rules |
 | /setnousername | Change the behavior of the no username filter |
