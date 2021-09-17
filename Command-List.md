@@ -55,3 +55,4 @@ List updated on 26/05/2021
 | /wiki {args} | Do a Wikipedia search |
 | /weather {args} | Do a Weather Search |
 | /inspire | Send a random quote from inspirobot |
+| /meme | Send a random meme |
