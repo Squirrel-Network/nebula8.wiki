@@ -16,7 +16,7 @@ List updated on 26/05/2021
 | /exit | The bot exits the chat |
 
 # Commands for Admin
-| Command | Description |
+| Command | Description | Where to use it|
 | --- | --- |
 | /ban  | ban a user in response |
 | /ban @username  | Ban a user by nickname (They are not used in response to a user) |
