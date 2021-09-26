@@ -17,7 +17,7 @@ List updated on 26/05/2021
 
 # Commands for Admin
 | Command | Description | Where to use it |
-| --- | --- |
+| --- | --- | --- |
 | /ban  | ban a user in response |
 | /ban @username  | Ban a user by nickname (They are not used in response to a user) |
 | /ban 123456789 | Ban a user by id (They are not used in response to a user) |
