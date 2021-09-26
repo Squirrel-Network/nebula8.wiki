@@ -7,13 +7,13 @@ List updated on 26/05/2021
 # Commands for Owner
 | Command | Description |
 | --- | --- |
-| /b {args} | BroadCast |
-| /server | Server Status |
-| /s | superban in response to a user |
-| /w | whitelist in response to a user |
-| /s iduser | superban user (They are not used in response to a user) |
-| /community| Save the community or update it |
-| /exit | The bot exits the chat |
+| /b {args} | BroadCast | Public |
+| /server | Server Status | Public/Private |
+| /s | superban in response to a user | Public |
+| /w | whitelist in response to a user | Public |
+| /s iduser | superban user (They are not used in response to a user) | Public/Private |
+| /community| Save the community or update it | Public |
+| /exit | The bot exits the chat | Public |
 
 # Commands for Admin
 | Command | Description | Where to use |
