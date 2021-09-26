@@ -5,8 +5,8 @@ List updated on 26/05/2021
 {args} = text to insert without the braces, if not present there is no text to insert.
 
 # Commands for Owner
-| Command | Description |
-| --- | --- |
+| Command | Description | Where to use |
+| --- | --- | --- |
 | /b {args} | BroadCast | Public |
 | /server | Server Status | Public/Private |
 | /s | superban in response to a user | Public |
