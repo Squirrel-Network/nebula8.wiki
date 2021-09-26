@@ -19,7 +19,7 @@ List updated on 26/05/2021
 | Command | Description | Where to use it |
 | --- | --- | --- |
 | /ban  | ban a user in response |
-| /ban @username  | Ban a user by nickname (They are not used in response to a user) |
+| /ban @username  | Ban a user by nickname (They are not used in response to a user) | Public |
 | /ban 123456789 | Ban a user by id (They are not used in response to a user) |
 | /warn  | warn a user in response |
 | /setwarn  | Configure the maximum number of warns |
