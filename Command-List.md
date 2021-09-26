@@ -40,7 +40,7 @@ List updated on 26/05/2021
 # Commands for User
 | Command | Description | Where to use |
 | --- | --- | --- |
-| /start | Start the Bot/Help (It works in private) | Private |
+| /start | Start the Bot/Help  | Private |
 | /source | Bot source and version | Public/Private |
 | /help | Do you need help? | Public/Private |
 | @admin | It can be used in response to a user or not, call the admins | Public |
