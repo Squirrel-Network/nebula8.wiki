@@ -38,14 +38,14 @@ List updated on 26/05/2021
 | /mute| Mute a user in the group in response to a user  | Public |
 
 # Commands for User
-| Command | Description |
-| --- | --- |
-| /start | Start the Bot/Help (It works in private) |
-| /source | Bot source and version |
-| /help | Do you need help? |
-| @admin | It can be used in response to a user or not, call the admins |
-| /io | Use it privately and it gives you information and tells you if you are blacklisted |
-| /kickme | You will be kicked by the group in which you type the command, we have it for free :) |
+| Command | Description | Where to use |
+| --- | --- | --- |
+| /start | Start the Bot/Help (It works in private) | Private |
+| /source | Bot source and version | Public/Private |
+| /help | Do you need help? | Public/Private |
+| @admin | It can be used in response to a user or not, call the admins | Public |
+| /io | Use it privately and it gives you information and tells you if you are blacklisted | Private |
+| /kickme | You will be kicked by the group in which you type the command, we have it for free :) | Public |
 
 # Plugins
 | Command | Description | Where to use |
