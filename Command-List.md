@@ -45,6 +45,7 @@ List updated on 26/05/2021
 | /help | Do you need help? |
 | @admin | It can be used in response to a user or not, call the admins |
 | /io | Use it privately and it gives you information and tells you if you are blacklisted |
+| /kickme | You will be kicked by the group in which you type the command, we have it for free :) |
 
 # Plugins
 | Command | Description |
