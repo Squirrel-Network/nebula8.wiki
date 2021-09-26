@@ -26,7 +26,7 @@ List updated on 26/05/2021
 | /lang  | Set Group Language | Public |
 | /status  | Info Group and Status | Public |
 | /info  | User information (to be used in response) | Public |
-| /say {args}  | make the bot repeat a message |
+| /say {args}  | make the bot repeat a message | Public |
 | /settings | Config the bot | Public |
 | /delete | delete message in response | Public |
 | /welcome {args} or /welcome | You can change the welcome of your group | Public |
