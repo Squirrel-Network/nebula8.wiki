@@ -18,24 +18,24 @@ List updated on 26/05/2021
 # Commands for Admin
 | Command | Description | Where to use |
 | --- | --- | --- |
-| /ban  | ban a user in response |
+| /ban  | ban a user in response | Public |
 | /ban @username  | Ban a user by nickname (They are not used in response to a user) | Public |
-| /ban 123456789 | Ban a user by id (They are not used in response to a user) |
-| /warn  | warn a user in response |
-| /setwarn  | Configure the maximum number of warns |
-| /lang  | Set Group Language |
-| /status  | Info Group and Status |
-| /info  | User information (to be used in response) |
+| /ban 123456789 | Ban a user by id (They are not used in response to a user) | Public |
+| /warn  | warn a user in response | Public |
+| /setwarn  | Configure the maximum number of warns | Public |
+| /lang  | Set Group Language | Public |
+| /status  | Info Group and Status | Public |
+| /info  | User information (to be used in response) | Public |
 | /say {args}  | make the bot repeat a message |
-| /settings | Config the bot |
-| /delete | delete message in response |
-| /welcome {args} or /welcome | You can change the welcome of your group |
-| /welcomebuttons add "titlebutton" "urlbutton" | Add a button to the welcome |
-| /welcomebuttons | Show the buttons in the welcome |
-| /check| Check the correct permissions of the bot |
-| /setrules {args}| Change the rules |
-| /setnousername | Change the behavior of the no username filter |
-| /mute| Mute a user in the group in response to a user  |
+| /settings | Config the bot | Public |
+| /delete | delete message in response | Public |
+| /welcome {args} or /welcome | You can change the welcome of your group | Public |
+| /welcomebuttons add "titlebutton" "urlbutton" | Add a button to the welcome | Public |
+| /welcomebuttons | Show the buttons in the welcome | Public |
+| /check| Check the correct permissions of the bot | Public |
+| /setrules {args}| Change the rules | Public |
+| /setnousername | Change the behavior of the no username filter | Public |
+| /mute| Mute a user in the group in response to a user  | Public |
 
 # Commands for User
 | Command | Description |
