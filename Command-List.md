@@ -48,12 +48,12 @@ List updated on 26/05/2021
 | /kickme | You will be kicked by the group in which you type the command, we have it for free :) |
 
 # Plugins
-| Command | Description |
-| --- | --- |
-| /google {args}  | Do a Google search |
-| /distro | Random Linux Distro |
-| /mdn {args} | Do a MDN search |
-| /wiki {args} | Do a Wikipedia search |
-| /weather {args} | Do a Weather Search |
-| /inspire | Send a random quote from inspirobot |
-| /meme | Send a random meme |
+| Command | Description | Where to use |
+| --- | --- | --- |
+| /google {args}  | Do a Google search | Public/Private |
+| /distro | Random Linux Distro | Public/Private |
+| /mdn {args} | Do a MDN search | Public/Private |
+| /wiki {args} | Do a Wikipedia search | Public/Private |
+| /weather {args} | Do a Weather Search | Public/Private |
+| /inspire | Send a random quote from inspirobot | Public/Private |
+| /meme | Send a random meme | Public/Private |
