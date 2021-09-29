@@ -17,5 +17,5 @@ There are two ways to install Nebula: with Docker and without.
 ### With Docker
 #### WIP
 
-### With Docker Portainer
+### With Docker + Portainer + Swarm
 #### WIP
