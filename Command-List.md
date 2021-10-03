@@ -36,6 +36,7 @@ List updated on 26/05/2021
 | /setrules {args}| Change the rules | Public |
 | /setnousername | Change the behavior of the no username filter | Public |
 | /mute| Mute a user in the group in response to a user  | Public |
+| /shield| Totally blocks the group in case of emergency | Public |
 
 # Commands for User
 | Command | Description | Where to use |
