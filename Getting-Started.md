@@ -14,7 +14,7 @@ There are two ways to install Nebula: with Docker and without.
 - Install requirements `pip install -r requirements.txt`
 - Create Database (https://github.com/Squirrel-Network/Nebula_Database/blob/main/nebula.sql)
 - Create .env File
-#### ENV EXAMPLE:
+#### .ENV EXAMPLE:
 
 TOKEN = 'YOURTOKEN'
 <br>
