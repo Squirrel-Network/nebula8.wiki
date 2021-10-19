@@ -14,7 +14,7 @@ There are two ways to install Nebula: with Docker and without.
 - Install requirements `pip install -r requirements.txt`
 - Create Database (wip)
 - Create .env File
-- ENV EXAMPLE:
+### ENV EXAMPLE:
 
 TOKEN = 'YOURTOKEN'
 MYSQL_HOST = 'localhost'
