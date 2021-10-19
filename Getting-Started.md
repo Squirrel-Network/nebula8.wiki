@@ -35,6 +35,8 @@ TG_DEFAULT_RULES = 'https://github.com/Squirrel-Network/GroupRules'
 TG_DEFAULT_LOG_CHANNEL = -100123456789
 <br>
 TG_DEFAULT_STAFF_GROUP = -100123456789
+<br>
+OPENWEATHER_TOKEN = 'YOURTOKEN'
 
 
 - Start with the command `python3 main.py`
