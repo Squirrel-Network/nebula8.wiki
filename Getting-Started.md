@@ -17,14 +17,23 @@ There are two ways to install Nebula: with Docker and without.
 #### ENV EXAMPLE:
 
 TOKEN = 'YOURTOKEN'
+<br>
 MYSQL_HOST = 'localhost'
+<br>
 MYSQL_PORT = 3306
+<br>
 MYSQL_USER = 'foo'
+<br>
 MYSQL_PASSWORD = 'bar'
+<br>
 MYSQL_DBNAME = 'nebula'
+<br>
 TG_DEFAULT_WELCOME = 'Welcome {} to the {} group'
+<br>
 TG_DEFAULT_RULES = 'https://github.com/Squirrel-Network/GroupRules'
+<br>
 TG_DEFAULT_LOG_CHANNEL = -100123456789
+<br>
 TG_DEFAULT_STAFF_GROUP = -100123456789
 
 
