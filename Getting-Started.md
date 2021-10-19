@@ -12,7 +12,7 @@ There are two ways to install Nebula: with Docker and without.
 - Create the virtual environment `python3 -m venv env`
 - Activate the environment `source env/bin/activate`
 - Install requirements `pip install -r requirements.txt`
-- Create Database (wip)
+- Create Database (https://github.com/Squirrel-Network/Nebula_Database/blob/main/nebula.sql)
 - Create .env File
 #### ENV EXAMPLE:
 
