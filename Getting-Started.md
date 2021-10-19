@@ -39,8 +39,15 @@ TG_DEFAULT_STAFF_GROUP = -100123456789
 
 - Start with the command `python3 main.py`
 
+
+***
+
+
 ### With Docker
 #### WIP
+
+
+***
 
 ### With Docker + Portainer + Swarm
 #### WIP
