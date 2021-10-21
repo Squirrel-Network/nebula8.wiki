@@ -13,6 +13,7 @@ List updated on 26/05/2021
 | /w | whitelist in response to a user | Public |
 | /s iduser | superban user (They are not used in response to a user) | Public/Private |
 | /community| Save the community or update it | Public |
+| /owner| add an owner to the database | Public |
 | /exit | The bot exits the chat | Public |
 
 # Commands for Admin
