@@ -48,6 +48,7 @@ List updated on 21/10/2021
 | @admin | It can be used in response to a user or not, call the admins | Public |
 | /io | Use it privately and it gives you information and tells you if you are blacklisted | Private |
 | /kickme | You will be kicked by the group in which you type the command, we have it for free :) | Public |
+| .fiko | Use it and you will see | Public |
 
 # Plugins
 | Command | Description | Where to use |
