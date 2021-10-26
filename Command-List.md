@@ -7,7 +7,8 @@ List updated on 21/10/2021
 # Commands for Owner
 | Command | Description | Where to use |
 | --- | --- | --- |
-| /b {args} | BroadCast | Public |
+| /b {args} | BroadCast Community | Public |
+| /gb {args} | Global BroadCast | Public |
 | /server | Server Status | Public/Private |
 | /s | superban in response to a user | Public |
 | /w | whitelist in response to a user | Public |
@@ -37,6 +38,8 @@ List updated on 21/10/2021
 | /setrules {args}| Change the rules | Public |
 | /setnousername | Change the behavior of the no username filter | Public |
 | /mute| Mute a user in the group in response to a user  | Public |
+| /badword| Add a badword to your group  | Public |
+| /badlist| View your group's badwords  | Public |
 | /shield| Totally blocks the group in case of emergency | Public |
 
 # Commands for User
