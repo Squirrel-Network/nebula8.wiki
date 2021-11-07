@@ -1,6 +1,6 @@
 ## Legend:
 <br>
-List updated on 26/10/2021
+List updated on 07/11/2021
 <br>
 {args} = text to insert without the braces, if not present there is no text to insert.
 
@@ -30,6 +30,7 @@ List updated on 26/10/2021
 | /info  | User information (to be used in response) | Public |
 | /say {args}  | make the bot repeat a message | Public |
 | /settings | Config the bot | Public |
+| /filters| Group Filter Manager | Public |
 | /delete | delete message in response | Public |
 | /welcome {args} or /welcome | You can change the welcome of your group | Public |
 | /welcomebuttons add "titlebutton" "urlbutton" | Add a button to the welcome | Public |
