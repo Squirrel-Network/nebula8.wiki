@@ -42,6 +42,7 @@ List updated on 07/11/2021
 | /badword| Add a badword to your group  | Public |
 | /badlist| View your group's badwords  | Public |
 | /shield| Totally blocks the group in case of emergency | Public |
+| /promote| Promote a user as admin | Public |
 
 # Commands for User
 | Command | Description | Where to use |
