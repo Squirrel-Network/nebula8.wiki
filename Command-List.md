@@ -1,6 +1,6 @@
 ## Legend:
 <br>
-List updated on 07/11/2021
+List updated on 18/01/2022
 <br>
 {args} = text to insert without the braces, if not present there is no text to insert.
 
@@ -23,7 +23,8 @@ List updated on 07/11/2021
 | /ban  | ban a user in response | Public |
 | /ban @username  | Ban a user by nickname (They are not used in response to a user) | Public |
 | /ban 123456789 | Ban a user by id (They are not used in response to a user) | Public |
-| /warn  | warn a user in response | Public |
+| /unban | warn a user in response | Public |
+| /warn or /warn reason  | warn a user in response | Public |
 | /setwarn  | Configure the maximum number of warns | Public |
 | /lang  | Set Group Language | Public |
 | /status  | Info Group and Status | Public |
