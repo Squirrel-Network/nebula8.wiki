@@ -24,7 +24,7 @@ List updated on 18/01/2022
 | /ban @username  | Ban a user by nickname (They are not used in response to a user) | Public |
 | /ban 123456789 | Ban a user by id (They are not used in response to a user) | Public |
 | /unban | unban a user in response | Public |
-| /warn or /warn reason  | warn a user in response | Public |
+| /warn or /warn {args}  | warn a user in response | Public |
 | /setwarn  | Configure the maximum number of warns | Public |
 | /lang  | Set Group Language | Public |
 | /status  | Info Group and Status | Public |
@@ -40,7 +40,7 @@ List updated on 18/01/2022
 | /setrules {args}| Change the rules | Public |
 | /setnousername | Change the behavior of the no username filter | Public |
 | /mute| Mute a user in the group in response to a user  | Public |
-| /badword| Add a badword to your group  | Public |
+| /badword {args}| Add a badword to your group  | Public |
 | /badlist| View your group's badwords  | Public |
 | /shield| Totally blocks the group in case of emergency | Public |
 | /promote| Promote a user as admin | Public |
