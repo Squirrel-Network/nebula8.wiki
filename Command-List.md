@@ -23,7 +23,7 @@ List updated on 18/01/2022
 | /ban  | ban a user in response | Public |
 | /ban @username  | Ban a user by nickname (They are not used in response to a user) | Public |
 | /ban 123456789 | Ban a user by id (They are not used in response to a user) | Public |
-| /unban | warn a user in response | Public |
+| /unban | unban a user in response | Public |
 | /warn or /warn reason  | warn a user in response | Public |
 | /setwarn  | Configure the maximum number of warns | Public |
 | /lang  | Set Group Language | Public |
