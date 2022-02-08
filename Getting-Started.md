@@ -19,6 +19,7 @@ There are two ways to install Nebula: with Docker and without.
 https://github.com/Squirrel-Network/nebula8/blob/master/.env.example
 
 
+
 - Start with the command `python3 main.py`
 
 
