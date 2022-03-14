@@ -27,6 +27,10 @@ https://github.com/Squirrel-Network/nebula8/blob/master/.env.example
 
 
 ### With Docker
+- Clone the repository `git clone https://github.com/Squirrel-Network/nebula8.git`
+
+`cd /nebula8`
+
 `docker build . -t nebula:v8.4`
 
 `docker run -d  -e TOKEN='YOURTOKEN' -e MYSQL_HOST='localhost' -e MYSQL_PORT=3306 -e MYSQL_USER='root' -e MYSQL_PASSWORD='YOURPASSWORD' -e MYSQL_DBNAME='nebula' -e TG_DEFAULT_WELCOME='Welcome {} to the {} group' -e TG_DEFAULT_RULES='https://github.com/Squirrel-Network/GroupRules' -e TG_DEFAULT_LOG_CHANNEL=-100123456789 -e TG_DEFAULT_STAFF_GROUP=-100123456789 -e DEV_CHAT_ID=-1001267698171 -e OPENWEATHER_TOKEN='YOURTOKEN' --name nebula nebula:v8.4`
