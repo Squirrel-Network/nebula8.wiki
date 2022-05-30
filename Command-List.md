@@ -11,10 +11,9 @@ List updated on 18/01/2022
 | /gb {args} | Global BroadCast | Public |
 | /server | Server Status | Public/Private |
 | /s | superban in response to a user | Public |
-| /s 123456789 | superban via telegram id | Public/Private |
+| /s iduser | superban user (They are not used in response to a user) | Public/Private |
 | /ms 123456789,321456789,98765432,ecc. | multisuperban | Public/Private |
 | /w | whitelist in response to a user | Public |
-| /s iduser | superban user (They are not used in response to a user) | Public/Private |
 | /community| Save the community or update it | Public |
 | /owner| add an owner to the database | Public |
 | /exit | The bot exits the chat | Public |
