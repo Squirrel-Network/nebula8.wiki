@@ -66,4 +66,3 @@ List updated on 18/01/2022
 | /wiki {args} | Do a Wikipedia search | Public/Private |
 | /weather {args} | Do a Weather Search | Public/Private |
 | /inspire | Send a random quote from inspirobot | Public/Private |
-| /meme | Send a random meme | Public/Private |
