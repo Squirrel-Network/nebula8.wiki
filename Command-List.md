@@ -1,5 +1,5 @@
 <br>
-List updated on 06/06/2022
+List updated on 13/08/2022
 <br>
 {args} = text to insert without the braces, if not present there is no text to insert.
 
@@ -44,6 +44,7 @@ List updated on 06/06/2022
 | /badlist| View your group's badwords  | Public |
 | /shield| Totally blocks the group in case of emergency | Public |
 | /promote| Promote a user as admin | Public |
+| /top| View the top 10 active or inactive users | Public |
 
 # Commands for User
 | Command | Description | Where to use |
@@ -56,6 +57,7 @@ List updated on 06/06/2022
 | /io | Use it privately and it gives you information and tells you if you are blacklisted | Private |
 | /kickme | You will be kicked by the group in which you type the command, we have it for free :) | Public |
 | .fiko | Use it and you will see | Public |
+| /usearch {args} | Search for a user in the database via username | Public |
 
 # Plugins
 | Command | Description | Where to use |
