@@ -1,4 +1,4 @@
-## Getting Started
+Getting Started
 There are two ways to install Nebula: with Docker and without.
 
 ### Without Docker
