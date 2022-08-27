@@ -5,6 +5,7 @@ There are two ways to install Nebula: with Docker and without.
 #### Requirements:
 - python 3.7+
 - MariaDB or MySQL
+- Redis
 - pip
 
 ### Installation With Linux:
