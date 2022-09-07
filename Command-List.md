@@ -32,7 +32,7 @@ List updated on 13/08/2022
 | /say {args}  | make the bot repeat a message | Public |
 | /settings | Config the bot | Public |
 | /filters| Group Filter Manager | Public |
-| /delete | delete message in response | Public |
+| /del | delete message in response | Public |
 | /welcome {args} or /welcome | You can change the welcome of your group | Public |
 | /welcomebuttons add "titlebutton" "urlbutton" | Add a button to the welcome | Public |
 | /welcomebuttons | Show the buttons in the welcome | Public |
