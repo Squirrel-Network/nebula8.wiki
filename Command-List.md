@@ -40,12 +40,13 @@ List updated on 13/09/2022
 | /setrules {args}| Change the rules | Public |
 | /setnousername | Change the behavior of the no username filter | Public |
 | /mute| Mute a user in the group in response to a user  | Public |
+| /mute @username 1d| Mute user by Username | Public |
+| /mute 123456789 1d| Mute user by Id | Public |
 | /badword {args}| Add a badword to your group  | Public |
 | /badlist| View your group's badwords  | Public |
 | /shield| Totally blocks the group in case of emergency | Public |
 | /promote| Promote a user as admin | Public |
 | /top| View the top 10 active or inactive users | Public |
-| /mute| Mute a user in response | Public |
 
 # Commands for User
 | Command | Description | Where to use |
