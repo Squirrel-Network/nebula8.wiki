@@ -55,10 +55,8 @@ List updated on 13/09/2022
   
    View the top 10 active or inactive users
   ### How to Use
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
+  ```
+  /top
   ```
 </details>
 
