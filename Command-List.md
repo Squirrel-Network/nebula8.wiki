@@ -50,8 +50,7 @@ List updated on 13/09/2022
     <summary>/top</summary>
 
   ### Description
-  
-   View the top 10 active or inactive users
+  > View the top 10 active or inactive users
   ### How to Use
   ```
   /top
