@@ -48,7 +48,7 @@ List updated on 13/09/2022
 | /promote| Promote a user as admin | Public |
 | /top| View the top 10 active or inactive users | Public |
 
-| <details>
+<details>
     <summary>Click me</summary>
 
   ### Heading
@@ -63,7 +63,7 @@ List updated on 13/09/2022
     console.log('Something', something);
   }
   ```
-</details>| View the top 10 active or inactive users | Public |
+</details>
 
 # Commands for User
 | Command | Description | Where to use |
