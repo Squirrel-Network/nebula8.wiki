@@ -49,13 +49,13 @@ List updated on 13/09/2022
 <details>
     <summary><b>/top</b></summary>
 
-  ### Description
+  ## Description
   > View the top 10 active or inactive users
-  ### How to Use
+  ## How to Use
   ```
   /top
   ```
-  * Video Example:
+  ### Video Example:
 </details>
 
 # Commands for User
