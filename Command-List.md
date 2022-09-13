@@ -47,7 +47,7 @@ List updated on 13/09/2022
 | /shield| Totally blocks the group in case of emergency | Public |
 | /promote| Promote a user as admin | Public |
 <details>
-    <summary>/top</summary>
+    <summary>```/top```</summary>
 
   ### Description
   > View the top 10 active or inactive users
