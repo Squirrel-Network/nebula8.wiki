@@ -55,6 +55,7 @@ List updated on 13/09/2022
   ```
   /top
   ```
+  * Video Example:
 </details>
 
 # Commands for User
