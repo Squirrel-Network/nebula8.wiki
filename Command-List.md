@@ -46,8 +46,6 @@ List updated on 13/09/2022
 | /badlist| View your group's badwords  | Public |
 | /shield| Totally blocks the group in case of emergency | Public |
 | /promote| Promote a user as admin | Public |
-| /top| View the top 10 active or inactive users | Public |
-
 <details>
     <summary>/top</summary>
 
