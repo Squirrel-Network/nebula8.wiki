@@ -1,5 +1,5 @@
 <br>
-List updated on 13/08/2022
+List updated on 13/09/2022
 <br>
 {args} = text to insert without the braces, if not present there is no text to insert.
 
@@ -45,6 +45,7 @@ List updated on 13/08/2022
 | /shield| Totally blocks the group in case of emergency | Public |
 | /promote| Promote a user as admin | Public |
 | /top| View the top 10 active or inactive users | Public |
+| /mute| Mute a user in response | Public |
 
 # Commands for User
 | Command | Description | Where to use |
