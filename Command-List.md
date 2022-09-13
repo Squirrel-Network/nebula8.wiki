@@ -56,6 +56,8 @@ List updated on 13/09/2022
   /top
   ```
   ### Video Example:
+     https://user-images.githubusercontent.com/11424277/190015909-be4df0ab-c642-4280-8cb2-83c99928b5d4.mp4
+
 </details>
 
 # Commands for User
