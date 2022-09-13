@@ -49,15 +49,12 @@ List updated on 13/09/2022
 | /top| View the top 10 active or inactive users | Public |
 
 <details>
-    <summary>Click me</summary>
+    <summary>/top</summary>
 
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-     
-  ### Some Code
+  ### Description
+  
+   View the top 10 active or inactive users
+  ### How to Use
   ```js
   function logSomething(something) {
     console.log('Something', something);
